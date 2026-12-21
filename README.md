@@ -2,7 +2,7 @@
 
 Can a model tell what is wrong with a fuel cell from one electrical measurement, and does it still work when the signal is noisy? This demo trains a small neural network and two classical models to recognise normal operation and five faults, then tests them with increasing noise.
 
-**All data here is simulated.** The scores below describe this demo and are not the results of the papers it builds on.
+> **Simulated data here, real experiments in the papers.** This demo uses only simulated spectra. The published papers it builds on use real experimental measurements from a high-temperature PEM fuel cell stack. Those measurements are not included here, so the scores below describe this demo and not the published results.
 
 ![Accuracy as noise increases](results/robustness.png)
 
@@ -47,7 +47,7 @@ The circuit values come from Table 2 of the 2024 paper below, which covers one c
 
 ## Papers
 
-The code is a cleaned-up, simplified version of methods from my PhD at Aalborg University:
+The code is a cleaned-up, simplified version of methods from my PhD at Aalborg University. Both papers use real experimental data; please see them for the experiments and the published results:
 
 - D. Yu, X. Li, S. S. Araya, S. L. Sahlin, F. Zhou, V. Liso. *A novel method of EIS application in online fault diagnosis of high-temperature PEMFC with CNN.* Journal of Power Sources 639 (2025) 236663. [doi.org/10.1016/j.jpowsour.2025.236663](https://doi.org/10.1016/j.jpowsour.2025.236663)
 - D. Yu, X. Li, S. S. Araya, S. L. Sahlin, V. Liso. *Data-driven diagnosis of high temperature PEM fuel cells based on the electrochemical impedance spectroscopy: Robustness improvement and evaluation.* Journal of Energy Chemistry 96 (2024) 544–558. [doi.org/10.1016/j.jechem.2024.05.014](https://doi.org/10.1016/j.jechem.2024.05.014)
